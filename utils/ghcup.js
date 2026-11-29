@@ -1,7 +1,4 @@
-#!/usr/bin/env -S deno run --allow-net --allow-read --allow-run --allow-write
-
-import * as encoding from "jsr:@std/encoding";
-import * as yaml from "jsr:@std/yaml";
+#!/usr/bin/env bun
 
 async function fetchJSON(url) {
   const r = await fetch(url);
@@ -16,7 +13,7 @@ const meta_json = await fetchJSON(
 function sri2hex(sri) {
   const [_algo, b64] = sri.split("-");
 
-  return encoding.encodeHex(encoding.decodeBase64(b64));
+  return Uint8Array.fromBase64(b64).toHex();
 }
 
 function meta2ghcup(obj) {
@@ -84,7 +81,7 @@ for (const flavour of ["gmp", "9.14", "9.12", "9.10", "9.8", "9.6"]) {
   }
 }
 
-await Deno.writeTextFile(
+await Bun.write(
   "ghcup-wasm-0.0.9.yaml",
-  yaml.stringify(ghcup_metadata, { lineWidth: 1024 })
+  Bun.YAML.stringify(ghcup_metadata, null, 2)
 );

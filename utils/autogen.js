@@ -1,4 +1,4 @@
-#!/usr/bin/env -S deno run --allow-net --allow-read --allow-run --allow-write
+#!/usr/bin/env bun
 
 async function fetchJSON(url) {
   const r = await fetch(url);
@@ -24,12 +24,11 @@ async function fetchGitHubLatestReleaseURL(owner, repo, suffix) {
 }
 
 async function fetchurl(url) {
-  const cmd = new Deno.Command("nix", {
-    args: ["store", "prefetch-file", "--hash-type", "sha512", "--json", url],
-    stdin: "null",
-    stderr: "null",
-  });
-  const { stdout } = await cmd.output();
+  const cmd = Bun.spawn(
+    ["nix", "store", "prefetch-file", "--hash-type", "sha512", "--json", url],
+    { stdin: "ignore", stderr: "ignore" }
+  );
+  const [stdout] = await Promise.all([cmd.stdout.bytes(), cmd.exited]);
   return {
     url,
     hash: JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(stdout))
@@ -155,7 +154,7 @@ const _cabal_x86_64_darwin = fetchurl(
   "https://downloads.haskell.org/cabal/cabal-install-3.14.2.0/cabal-install-3.14.2.0-x86_64-darwin.tar.xz"
 );
 
-await Deno.writeTextFile(
+await Bun.write(
   "autogen.json",
   JSON.stringify(
     {
