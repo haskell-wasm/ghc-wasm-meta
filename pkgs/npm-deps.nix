@@ -17,7 +17,7 @@ buildNpmPackage {
     "package.json"
     "package-lock.json"
   ];
-  npmDepsHash = "sha256-dz83AmHUKu206FW+zfWH3FLoyiaH1/vyuAXkLGrlXZE=";
+  npmDepsHash = "sha256-j8lbwL0BZ/+R3hq9PevkaYU1I+o4GCutu0weSTUaWvM=";
 
   nativeBuildInputs =
     lib.optionals stdenv.hostPlatform.isLinux [ autoPatchelfHook ]
