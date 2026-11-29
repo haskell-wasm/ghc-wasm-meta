@@ -88,20 +88,20 @@
     "hash": "sha256-Um9Gcu9zKl0pzFYL3RmAnyFJozOPKVoq1NnU2jilI0s="
   },
   "nodejs": {
-    "url": "https://github.com/haskell-wasm/node-static/releases/download/v26.11.1/node-v26.11.1-linux-x64-static.tar.xz",
-    "hash": "sha512-u3bhILcaVPXNgWFpvHMRgEybEGi6M/313y5NlqE+vg1PA5JjxbP+BVzTBYPotGkMkXAZwLChMr362Z3YuuUG2g=="
+    "url": "https://github.com/haskell-wasm/node-static/releases/download/v26.13.1/node-v26.13.1-linux-x64-static.tar.xz",
+    "hash": "sha512-rPPT8Dvh+dihPMnMEPMgC2RUR02A+2fczvvS058n3XhA2h4Y/7rWySo0ETSJCut1dtu8WGe5qcVWYRP5wmqXPQ=="
   },
   "nodejs_aarch64_linux": {
-    "url": "https://github.com/haskell-wasm/node-static/releases/download/v26.11.1/node-v26.11.1-linux-arm64-static.tar.xz",
-    "hash": "sha512-yBhEy2v2ZnyLlMgwic/O0fFuzSlHoMV/G5hXPnUa3nJwOS+xkGSyPNNmxivVR4DQDxlolE6nbuBz4g0KhvWaXw=="
+    "url": "https://github.com/haskell-wasm/node-static/releases/download/v26.13.1/node-v26.13.1-linux-arm64-static.tar.xz",
+    "hash": "sha512-In7pjjbSXOIANU5zoVh8liCKxalG3saiqSK5xREoTDAjuE8y20Ed7QPPlk1ZoUxFor+TE2KN5zNsx0ynwq4yfg=="
   },
   "nodejs_aarch64_darwin": {
-    "url": "https://github.com/haskell-wasm/node-static/releases/download/v26.11.1/node-v26.11.1-darwin-arm64.tar.xz",
-    "hash": "sha512-IkfzMHPKkyMOViC7SOR7FC0B6pkQ/B0OSuJpAW3dgyApTo4O+2AiThKu0awjRziTD4N4duIBdM2t7ELahsgo6g=="
+    "url": "https://github.com/haskell-wasm/node-static/releases/download/v26.13.1/node-v26.13.1-darwin-arm64.tar.xz",
+    "hash": "sha512-aVLzK2XRIQZMtGBNZD4aszIKwLkwj24gUXMW+LL+4AwPTognz23dS2at+dQAvTi8Vw20PQjkqum9M/MITyYPcg=="
   },
   "nodejs_x86_64_darwin": {
-    "url": "https://github.com/haskell-wasm/node-static/releases/download/v26.11.1/node-v26.11.1-darwin-x64.tar.xz",
-    "hash": "sha512-g3GEt6K/ZpvyuOTAfCBrsNaIt7j1aFYzObfH5kCGgusxmTK/PuG66F/kNAWYIWzuHzn1704ym/NwggEZEhRkeA=="
+    "url": "https://github.com/haskell-wasm/node-static/releases/download/v26.13.1/node-v26.13.1-darwin-x64.tar.xz",
+    "hash": "sha512-8IB+wM9EqwS8X5w/OZyH37LxWsqiq4KRGy4bqY2sPytD/avD1NdoJ93gWa7cJE3z+EuBSv3ByB+Ljw6UX5sE9g=="
   },
   "binaryen": {
     "url": "https://github.com/haskell-wasm/binaryen/releases/download/version_133/binaryen-version_133-x86_64-linux-static.tar.gz",
