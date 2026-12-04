@@ -298,6 +298,7 @@ x86_64-linux-alpine:
   image: ghcr.io/nixos/nix
   before_script:
     - echo "accept-flake-config = true" >> /etc/nix/nix.conf
+    - echo "allow-dirty-locks = true" >> /etc/nix/nix.conf
     - echo "compress-build-log = false" >> /etc/nix/nix.conf
     - echo "experimental-features = nix-command flakes" >> /etc/nix/nix.conf
     - echo "cores = $CPUS" >> /etc/nix/nix.conf
