@@ -88,52 +88,52 @@
     "hash": "sha256-Um9Gcu9zKl0pzFYL3RmAnyFJozOPKVoq1NnU2jilI0s="
   },
   "nodejs": {
-    "url": "https://github.com/haskell-wasm/node-static/releases/download/v26.14.0/node-v26.14.0-linux-x64-static.tar.xz",
-    "hash": "sha512-sRlpoUsjs+XRoKEPYmRtxTugXl+Tntc+q1DPG6NR1vg3UkesZZRw7uwH0cDQMhVM/kIH7hcWipU/uvz6s88l/g=="
+    "url": "https://github.com/haskell-wasm/node-static/releases/download/v26.14.0-1/node-v26.14.0-linux-x64-static.tar.xz",
+    "hash": "sha512-6AGN1ygYQTyBOFFdYNfqF8MLo7kCOIy1653TohK+sl8x1X6L13PNETbSBWNkf5pC9V904ayXyD76MrhtBpUYjA=="
   },
   "nodejs_aarch64_linux": {
-    "url": "https://github.com/haskell-wasm/node-static/releases/download/v26.14.0/node-v26.14.0-linux-arm64-static.tar.xz",
-    "hash": "sha512-gT5PMb2nrR0Z09ga5xIuK2GPPyyj8VrKZ5aIqOQtXjzK/a+76UJXnBP754D7sJIO3UoY4rRfXUh1P/lPgkWWuQ=="
+    "url": "https://github.com/haskell-wasm/node-static/releases/download/v26.14.0-1/node-v26.14.0-linux-arm64-static.tar.xz",
+    "hash": "sha512-/UbTRrO0S8zHdNX7r8Up+M/jVE5ZcIGEcPrT8+eXqtNyTme0r2ur/8EXqiHM4x2aEalgQHVAL/cOcHnuVHk/Lw=="
   },
   "nodejs_aarch64_darwin": {
-    "url": "https://github.com/haskell-wasm/node-static/releases/download/v26.14.0/node-v26.14.0-darwin-arm64.tar.xz",
-    "hash": "sha512-tOSg5xljWXTxHp9yZx230EYgTGyODalLMLqhERbm5qMHC9cU8pbZbU0joX2IdS8bjV3R8jNwBIWkTLos3BLhTQ=="
+    "url": "https://github.com/haskell-wasm/node-static/releases/download/v26.14.0-1/node-v26.14.0-darwin-arm64.tar.xz",
+    "hash": "sha512-Mxw0E4GvnvvTlxQqPve4WiZofBsflpcqHMy76CilGpaIk5aGtQrCGHgN23F0uXE/ZhMEYiWPuzC+J3kjQCnC9Q=="
   },
   "nodejs_x86_64_darwin": {
-    "url": "https://github.com/haskell-wasm/node-static/releases/download/v26.14.0/node-v26.14.0-darwin-x64.tar.xz",
-    "hash": "sha512-t5apVrlxVHRMymyRtBRAeWYY6VPORrq4Z+piaZjXBMKGAj3pqXJAzIP6gWvdkVnVYW7aZmfXwkwgqrRecsr0iQ=="
+    "url": "https://github.com/haskell-wasm/node-static/releases/download/v26.14.0-1/node-v26.14.0-darwin-x64.tar.xz",
+    "hash": "sha512-1NAunOGLMGY4nT0aefgDmLxrzC56E69V1I1R2AgKHfabOWoYRn/MHbMGXPgb1iSGlrjPqqpTbC1mNuTdKjLCbQ=="
   },
   "binaryen": {
-    "url": "https://github.com/haskell-wasm/binaryen/releases/download/version_133/binaryen-version_133-x86_64-linux-static.tar.gz",
-    "hash": "sha512-erbN2mUuTS2Xe8pdF607PTT8+3CYDZI9zHGQA5F2nchaeMRDgXnCb3c2wfKhMwHbBcMYGBNwWa9Aoew9OvEOcQ=="
+    "url": "https://github.com/haskell-wasm/binaryen/releases/download/version_134.a/binaryen-version_134.a-x86_64-linux-static.tar.gz",
+    "hash": "sha512-4poqFATmDcrmm6m9zZWNmRSypRwyS6FizMNFyzsT1x9tBWaovwPh6KAaBBoyJhV5eZ2c0v0cXRQtKgDZ9FA1vw=="
   },
   "binaryen_aarch64_linux": {
-    "url": "https://github.com/haskell-wasm/binaryen/releases/download/version_133/binaryen-version_133-aarch64-linux-static.tar.gz",
-    "hash": "sha512-jhjJk5dsYtl6V6YwCjW/2HhaJ/T6jXoYXbVymGNUkVPG6ZAzgserzDt87BsSg8KolfIiY45g60sIStsOm1FWfQ=="
+    "url": "https://github.com/haskell-wasm/binaryen/releases/download/version_134.a/binaryen-version_134.a-aarch64-linux-static.tar.gz",
+    "hash": "sha512-2B1VqSyUHDV/3K1+LuiS0ZtIwiSG3Mn3CH/I8oEJ0LbDvzmR0xZBmfwBu/BswJYbKb50iym0l8EdnnFchn3RqA=="
   },
   "binaryen_aarch64_darwin": {
-    "url": "https://github.com/WebAssembly/binaryen/releases/download/version_133/binaryen-version_133-arm64-macos.tar.gz",
-    "hash": "sha512-3DrpP0NqasY+4CqyN3S81xurP9XD6RrhbVEPVPCgD43e/jSqIrsAuOW1b3Y6yiEaz/XzE5y9oUJuwgKysUZiWw=="
+    "url": "https://github.com/WebAssembly/binaryen/releases/download/version_134.a/binaryen-version_134.a-arm64-macos.tar.gz",
+    "hash": "sha512-/W7Q7QtelLNNbqso2DoS5rqGewLeRcgfbPMtYrylqtdQWVHCuKX13tVhG3sNXC42a+W5UitOrgVF4AFtNEg+0g=="
   },
   "binaryen_x86_64_darwin": {
-    "url": "https://github.com/WebAssembly/binaryen/releases/download/version_133/binaryen-version_133-x86_64-macos.tar.gz",
-    "hash": "sha512-7e4CpfnXC/J0F2AsiPXBjhg9KQrLwuCoHUR2/HWQjaAcqjuEEKAGObW2y/22GqTYKS+an8OWvJd0YeVyrXmlaA=="
+    "url": "https://github.com/WebAssembly/binaryen/releases/download/version_134.a/binaryen-version_134.a-x86_64-macos.tar.gz",
+    "hash": "sha512-UFh9UeKswyonTl0FibKPKVus9qPAd8AqyqnQ2fw/SlbdGyHYGgfqCK5dphk+qJAqz0SEGERvcInNcp3epslRXA=="
   },
   "wasmtime": {
-    "url": "https://github.com/haskell-wasm/wasm-tools-static/releases/download/261129/wasm-tools-261129-x86_64-linux.tar.zst",
-    "hash": "sha512-1zalTkD3SO/1sweCZ3vkRSKSwgkjWiHTLhgo9qSmIOdHLxWSklhFpW+9pllDie+8tqTmRDupbP2udNUUXP/khA=="
+    "url": "https://github.com/haskell-wasm/wasm-tools-static/releases/download/261205/wasm-tools-261205-x86_64-linux.tar.zst",
+    "hash": "sha512-JP3P6jZBrPaTORSrKuCTGKrBzOtjNG7pnxQ9YB7WXBTegCeyqNI4hoHMC6VWkLFg/deS6Yr/Ji7I8sg18y3HaA=="
   },
   "wasmtime_aarch64_linux": {
-    "url": "https://github.com/haskell-wasm/wasm-tools-static/releases/download/261129/wasm-tools-261129-aarch64-linux.tar.zst",
-    "hash": "sha512-CVfL8lKSopmT2mEaX8+ODniGnAUYWQRl5fU9hcvQMwSUkegYPRIyaRT7w7cHfUr4jvVcBxBaXhlwL+YN/rojVA=="
+    "url": "https://github.com/haskell-wasm/wasm-tools-static/releases/download/261205/wasm-tools-261205-aarch64-linux.tar.zst",
+    "hash": "sha512-wPsDkrj/yPNi1/j2w1f7Ya8MzY8OR462fypfECmIKruNQA8nRQ2SjF1ZTkNEV+aLZkrZG8yVdyBR29Emi3e3BA=="
   },
   "wasmtime_aarch64_darwin": {
-    "url": "https://github.com/haskell-wasm/wasm-tools-static/releases/download/261129/wasm-tools-261129-darwin-aarch64.tar.zst",
-    "hash": "sha512-uy86ZQN5+wRwvTJWpUEIngdOUJmPCaH2GFDBRubWfFxIffJSuBzG9AzXmMn6HH5Pr+lEEB8krxJO4FKQPPYmKQ=="
+    "url": "https://github.com/haskell-wasm/wasm-tools-static/releases/download/261205/wasm-tools-261205-darwin-aarch64.tar.zst",
+    "hash": "sha512-dGGHAiq1J8hFKsGmQ/7vpwQwhnR361zz1JGX6HSsaOC2W/bPZQYaWNZFewD3OqBC2AFIk3DulxHut7UMw3SFRg=="
   },
   "wasmtime_x86_64_darwin": {
-    "url": "https://github.com/haskell-wasm/wasm-tools-static/releases/download/261129/wasm-tools-261129-darwin-x86_64.tar.zst",
-    "hash": "sha512-8XkXYcrWmcT9dQK5HUjGpQGm8NzxrBgNyd+sPyLZAc88SvXw4R2JPO74hdYz2Zzb+IEimUmlEDH+NGWELxbiSQ=="
+    "url": "https://github.com/haskell-wasm/wasm-tools-static/releases/download/261205/wasm-tools-261205-darwin-x86_64.tar.zst",
+    "hash": "sha512-qVYJhGzaiaqKtmrBdslnacQ3/5eqj27BbBow7RHTwgBgk8jasNKsfji5Ti1a/QXs6JskVojnE9UAWkiwm9Lf1Q=="
   },
   "cabal": {
     "url": "https://downloads.haskell.org/cabal/cabal-install-3.14.2.0/cabal-install-3.14.2.0-x86_64-linux-alpine3_18.tar.xz",
