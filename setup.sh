@@ -38,6 +38,8 @@ host_specific() {
       GHC="wasm32-wasi-ghc-gmp-aarch64-linux-9.12"
     elif [[ "$FLAVOUR" == 9.14 ]]; then
       GHC="wasm32-wasi-ghc-gmp-aarch64-linux-9.14"
+    elif [[ "$FLAVOUR" == 10.0 ]]; then
+      GHC="wasm32-wasi-ghc-gmp-aarch64-linux-10.0"
     else
       echo "No prebuilt GHC wasm bindist with flavour $FLAVOUR on aarch64-linux"
       exit 1
@@ -60,6 +62,8 @@ host_specific() {
         GHC="wasm32-wasi-ghc-gmp-x86_64-darwin-9.12"
       elif [[ "$FLAVOUR" == 9.14 ]]; then
         GHC="wasm32-wasi-ghc-gmp-x86_64-darwin-9.14"
+      elif [[ "$FLAVOUR" == 10.0 ]]; then
+        GHC="wasm32-wasi-ghc-gmp-x86_64-darwin-10.0"
       else
         echo "No prebuilt GHC wasm bindist with flavour $FLAVOUR on x86_64-darwin"
         exit 1
@@ -79,6 +83,8 @@ host_specific() {
         GHC="wasm32-wasi-ghc-gmp-aarch64-darwin-9.12"
       elif [[ "$FLAVOUR" == 9.14 ]]; then
         GHC="wasm32-wasi-ghc-gmp-aarch64-darwin-9.14"
+      elif [[ "$FLAVOUR" == 10.0 ]]; then
+        GHC="wasm32-wasi-ghc-gmp-aarch64-darwin-10.0"
       else
         echo "No prebuilt GHC wasm bindist with flavour $FLAVOUR on aarch64-darwin"
         exit 1

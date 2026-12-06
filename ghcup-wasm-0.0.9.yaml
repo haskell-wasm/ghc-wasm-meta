@@ -1,129 +1,182 @@
 toolRequirements: {}
 ghcupDownloads:
   GHC:
-    wasm32-wasi-10.1.20260729:
+    wasm32-wasi-10.1.20261130:
       viTags: []
       viArch:
         A_64:
-          Linux_UnknownLinux: &ref_0
+          Linux_UnknownLinux:
+            &Linux_UnknownLinux
             unknown_versioning:
-              dlHash: 5be0e83bc71c7393d8187deab55fb085e94c95d1f6cc1a8614fdeae984f1efdd
-              dlSubdir: ghc-10.1.20260729-wasm32-wasi
-              dlUri: 'https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp.tar.xz'
-              dlOutput: 5be0e83bc71c7393d8187deab55fb085e94c95d1f6cc1a8614fdeae984f1efdd.tar.xz
-          Linux_Alpine: *ref_0
-    wasm32-wasi-9.14.1.20260731:
+              dlHash: e05a7dac775003f376bcd40b34dc571918ae77a31ffd094095745d44546243b3
+              dlSubdir: ghc-10.1.20261130-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp.tar.xz
+              dlOutput: e05a7dac775003f376bcd40b34dc571918ae77a31ffd094095745d44546243b3.tar.xz
+          Linux_Alpine:
+            *Linux_UnknownLinux
+    wasm32-wasi-10.0.0.20261205:
       viTags: []
       viArch:
         A_64:
-          Linux_UnknownLinux: &ref_1
+          Linux_UnknownLinux:
+            &Linux_UnknownLinux1
             unknown_versioning:
-              dlHash: b7dcc471472e56635c8624e4efa90b21b2491aa0277458a2dd113e04cef703a5
-              dlSubdir: ghc-9.14.1.20260731-wasm32-wasi
-              dlUri: 'https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-9.14.tar.xz'
-              dlOutput: b7dcc471472e56635c8624e4efa90b21b2491aa0277458a2dd113e04cef703a5.tar.xz
-          Linux_Alpine: *ref_1
+              dlHash: 9ffb7f2ed93e560cff490203f09d4c0b5aed50ae5a09083a2dcced577b6b9f69
+              dlSubdir: ghc-10.0.0.20261205-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-10.0.tar.xz
+              dlOutput: 9ffb7f2ed93e560cff490203f09d4c0b5aed50ae5a09083a2dcced577b6b9f69.tar.xz
+          Linux_Alpine:
+            *Linux_UnknownLinux1
           Darwin:
             unknown_versioning:
-              dlHash: 818c1718da01b8195f5005d730cf3d3794560c1b29d6401065b1aaabe64cf545
-              dlSubdir: ghc-9.14.1.20260731-wasm32-wasi
-              dlUri: 'https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-x86_64-darwin-9.14.tar.xz'
-              dlOutput: 818c1718da01b8195f5005d730cf3d3794560c1b29d6401065b1aaabe64cf545.tar.xz
+              dlHash: 8fe7c8bfc8184398902f984487ecf299f80ac58021c85fb5f6b719400a4149a9
+              dlSubdir: ghc-10.0.0.20261205-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-x86_64-darwin-10.0.tar.xz
+              dlOutput: 8fe7c8bfc8184398902f984487ecf299f80ac58021c85fb5f6b719400a4149a9.tar.xz
         A_ARM64:
           Darwin:
             unknown_versioning:
-              dlHash: 65d6a58d6f4a34ce5da877cba26da0092e9e2dee13b0189942e050c496477116
-              dlSubdir: ghc-9.14.1.20260731-wasm32-wasi
-              dlUri: 'https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-aarch64-darwin-9.14.tar.xz'
-              dlOutput: 65d6a58d6f4a34ce5da877cba26da0092e9e2dee13b0189942e050c496477116.tar.xz
-          Linux_UnknownLinux: &ref_2
+              dlHash: 5dc3be44c60f14b93f263a117f2d788a3219b45dd4f9edd551affc640590a437
+              dlSubdir: ghc-10.0.0.20261205-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-darwin-10.0.tar.xz
+              dlOutput: 5dc3be44c60f14b93f263a117f2d788a3219b45dd4f9edd551affc640590a437.tar.xz
+          Linux_UnknownLinux:
+            &Linux_UnknownLinux2
             unknown_versioning:
-              dlHash: 8ec495403c81e695e55ea831d48e1fb55493960a4acb0dce1e21c0d1c771617e
-              dlSubdir: ghc-9.14.1.20260731-wasm32-wasi
-              dlUri: 'https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-aarch64-linux-9.14.tar.xz'
-              dlOutput: 8ec495403c81e695e55ea831d48e1fb55493960a4acb0dce1e21c0d1c771617e.tar.xz
-          Linux_Alpine: *ref_2
-    wasm32-wasi-9.12.4.20260731:
+              dlHash: 36398c44c6f653cc773fd70ff8f361cf01b36608a53c607771c3dd76a0edd651
+              dlSubdir: ghc-10.0.0.20261205-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-linux-10.0.tar.xz
+              dlOutput: 36398c44c6f653cc773fd70ff8f361cf01b36608a53c607771c3dd76a0edd651.tar.xz
+          Linux_Alpine:
+            *Linux_UnknownLinux2
+    wasm32-wasi-9.14.1.20261206:
       viTags: []
       viArch:
         A_64:
-          Linux_UnknownLinux: &ref_3
+          Linux_UnknownLinux:
+            &Linux_UnknownLinux3
             unknown_versioning:
-              dlHash: f5a2c0f719990694f66f05dcc72b48779a55bceef3acd68be1702f490ebfe2ab
-              dlSubdir: ghc-9.12.4.20260731-wasm32-wasi
-              dlUri: 'https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-9.12.tar.xz'
-              dlOutput: f5a2c0f719990694f66f05dcc72b48779a55bceef3acd68be1702f490ebfe2ab.tar.xz
-          Linux_Alpine: *ref_3
+              dlHash: 5ba9cc9f8b064de2bc9e2c835c665da15265e8fe5e66b63df33ecf2710909457
+              dlSubdir: ghc-9.14.1.20261206-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-9.14.tar.xz
+              dlOutput: 5ba9cc9f8b064de2bc9e2c835c665da15265e8fe5e66b63df33ecf2710909457.tar.xz
+          Linux_Alpine:
+            *Linux_UnknownLinux3
           Darwin:
             unknown_versioning:
-              dlHash: ba5c23ea2689c342523d3e801e12d6bc763ba055d7de2ccfc514cf9214eb6e9a
-              dlSubdir: ghc-9.12.4.20260731-wasm32-wasi
-              dlUri: 'https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-x86_64-darwin-9.12.tar.xz'
-              dlOutput: ba5c23ea2689c342523d3e801e12d6bc763ba055d7de2ccfc514cf9214eb6e9a.tar.xz
+              dlHash: 1f1873b09b37091330d08f40f487d0c5345394e9c98f0a2fca643753b4d84512
+              dlSubdir: ghc-9.14.1.20261206-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-x86_64-darwin-9.14.tar.xz
+              dlOutput: 1f1873b09b37091330d08f40f487d0c5345394e9c98f0a2fca643753b4d84512.tar.xz
         A_ARM64:
           Darwin:
             unknown_versioning:
-              dlHash: 5140f7e75c7a5b45dda89032bb017c4468c1b0889f648fae964442ed977240fe
-              dlSubdir: ghc-9.12.4.20260731-wasm32-wasi
-              dlUri: 'https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-aarch64-darwin-9.12.tar.xz'
-              dlOutput: 5140f7e75c7a5b45dda89032bb017c4468c1b0889f648fae964442ed977240fe.tar.xz
-          Linux_UnknownLinux: &ref_4
+              dlHash: 7f0701f925eb0e817614fd950acda2989f608035511370c3bc578ffb74af3115
+              dlSubdir: ghc-9.14.1.20261206-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-darwin-9.14.tar.xz
+              dlOutput: 7f0701f925eb0e817614fd950acda2989f608035511370c3bc578ffb74af3115.tar.xz
+          Linux_UnknownLinux:
+            &Linux_UnknownLinux4
             unknown_versioning:
-              dlHash: 0078f9f8a2dc813b41518528cbfc7dd62916e6b44eb855592bf62011c588cab1
-              dlSubdir: ghc-9.12.4.20260731-wasm32-wasi
-              dlUri: 'https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-aarch64-linux-9.12.tar.xz'
-              dlOutput: 0078f9f8a2dc813b41518528cbfc7dd62916e6b44eb855592bf62011c588cab1.tar.xz
-          Linux_Alpine: *ref_4
-    wasm32-wasi-9.10.3.20260731:
+              dlHash: 3e343c250d5a85c3a3f58e593ad8932ce4d5c3f410d0c8a0b7d4c2f4fc167616
+              dlSubdir: ghc-9.14.1.20261206-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-linux-9.14.tar.xz
+              dlOutput: 3e343c250d5a85c3a3f58e593ad8932ce4d5c3f410d0c8a0b7d4c2f4fc167616.tar.xz
+          Linux_Alpine:
+            *Linux_UnknownLinux4
+    wasm32-wasi-9.12.4.20261206:
       viTags: []
       viArch:
         A_64:
-          Linux_UnknownLinux: &ref_5
+          Linux_UnknownLinux:
+            &Linux_UnknownLinux5
             unknown_versioning:
-              dlHash: 3c78c2f632d516c622dac7efc7b0796322a5cdec8a7f6837bfa83495099ec5f1
-              dlSubdir: ghc-9.10.3.20260731-wasm32-wasi
-              dlUri: 'https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-9.10.tar.xz'
-              dlOutput: 3c78c2f632d516c622dac7efc7b0796322a5cdec8a7f6837bfa83495099ec5f1.tar.xz
-          Linux_Alpine: *ref_5
+              dlHash: 45e434dbb029a4b808f313005a935a28583fab3dcc17fd27398501ffe00dc0d9
+              dlSubdir: ghc-9.12.4.20261206-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-9.12.tar.xz
+              dlOutput: 45e434dbb029a4b808f313005a935a28583fab3dcc17fd27398501ffe00dc0d9.tar.xz
+          Linux_Alpine:
+            *Linux_UnknownLinux5
           Darwin:
             unknown_versioning:
-              dlHash: 85284d4d02d238dc81743408d45b37c7a0f76116b6b448d584dd71af74dad421
-              dlSubdir: ghc-9.10.3.20260731-wasm32-wasi
-              dlUri: 'https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-x86_64-darwin-9.10.tar.xz'
-              dlOutput: 85284d4d02d238dc81743408d45b37c7a0f76116b6b448d584dd71af74dad421.tar.xz
+              dlHash: 0926c2755b2ac2ed8df36f737719a51aaf5d6d9acb7f86344d64d74d80920607
+              dlSubdir: ghc-9.12.4.20261206-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-x86_64-darwin-9.12.tar.xz
+              dlOutput: 0926c2755b2ac2ed8df36f737719a51aaf5d6d9acb7f86344d64d74d80920607.tar.xz
         A_ARM64:
           Darwin:
             unknown_versioning:
-              dlHash: 1052e97113b856cfa41f9d3b94852d82c7cec5423c62c00da0f47c0e79b188ce
-              dlSubdir: ghc-9.10.3.20260731-wasm32-wasi
-              dlUri: 'https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-aarch64-darwin-9.10.tar.xz'
-              dlOutput: 1052e97113b856cfa41f9d3b94852d82c7cec5423c62c00da0f47c0e79b188ce.tar.xz
-          Linux_UnknownLinux: &ref_6
+              dlHash: 24f8ffd708c4d2cba9df45dee328b04b0f0ed96a99ba6448cef99eb67850e26f
+              dlSubdir: ghc-9.12.4.20261206-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-darwin-9.12.tar.xz
+              dlOutput: 24f8ffd708c4d2cba9df45dee328b04b0f0ed96a99ba6448cef99eb67850e26f.tar.xz
+          Linux_UnknownLinux:
+            &Linux_UnknownLinux6
             unknown_versioning:
-              dlHash: 0a820f66b671b8182c9ecafc01d03aaa4c4a9e9b55cc8c86037184164c8eb08f
-              dlSubdir: ghc-9.10.3.20260731-wasm32-wasi
-              dlUri: 'https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-aarch64-linux-9.10.tar.xz'
-              dlOutput: 0a820f66b671b8182c9ecafc01d03aaa4c4a9e9b55cc8c86037184164c8eb08f.tar.xz
-          Linux_Alpine: *ref_6
+              dlHash: 4a6b1ac21690e08a850d9bb81862d257467e8d4075e42f1e2cbbba3e802dab31
+              dlSubdir: ghc-9.12.4.20261206-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-linux-9.12.tar.xz
+              dlOutput: 4a6b1ac21690e08a850d9bb81862d257467e8d4075e42f1e2cbbba3e802dab31.tar.xz
+          Linux_Alpine:
+            *Linux_UnknownLinux6
+    wasm32-wasi-9.10.3.20261206:
+      viTags: []
+      viArch:
+        A_64:
+          Linux_UnknownLinux:
+            &Linux_UnknownLinux7
+            unknown_versioning:
+              dlHash: 6f4a5e0f2eb06cd62cd66a904be8afbdea08e091f9582931b9ac503bc214f922
+              dlSubdir: ghc-9.10.3.20261206-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-9.10.tar.xz
+              dlOutput: 6f4a5e0f2eb06cd62cd66a904be8afbdea08e091f9582931b9ac503bc214f922.tar.xz
+          Linux_Alpine:
+            *Linux_UnknownLinux7
+          Darwin:
+            unknown_versioning:
+              dlHash: 3be7ecfb2972fe21a537d12e4864fe364a1d81864db37b2a58df748ff1c20943
+              dlSubdir: ghc-9.10.3.20261206-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-x86_64-darwin-9.10.tar.xz
+              dlOutput: 3be7ecfb2972fe21a537d12e4864fe364a1d81864db37b2a58df748ff1c20943.tar.xz
+        A_ARM64:
+          Darwin:
+            unknown_versioning:
+              dlHash: e28dd0967d993dc851185f6b06470eb23119584cc84e85f3ef13061f5a7e669f
+              dlSubdir: ghc-9.10.3.20261206-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-darwin-9.10.tar.xz
+              dlOutput: e28dd0967d993dc851185f6b06470eb23119584cc84e85f3ef13061f5a7e669f.tar.xz
+          Linux_UnknownLinux:
+            &Linux_UnknownLinux8
+            unknown_versioning:
+              dlHash: 62ddb08fe9ddc7ee76af43d18fe51ad09efbeb58a3efa1e986d3af6c04122d71
+              dlSubdir: ghc-9.10.3.20261206-wasm32-wasi
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-linux-9.10.tar.xz
+              dlOutput: 62ddb08fe9ddc7ee76af43d18fe51ad09efbeb58a3efa1e986d3af6c04122d71.tar.xz
+          Linux_Alpine:
+            *Linux_UnknownLinux8
     wasm32-wasi-9.8.4.20250206:
       viTags: []
       viArch:
         A_64:
-          Linux_UnknownLinux: &ref_7
+          Linux_UnknownLinux:
+            &Linux_UnknownLinux9
             unknown_versioning:
               dlHash: 93a6700d6db21b789c6501730518a6077d6b816f3a4be8a3badbcf44b6f42f36
               dlSubdir: ghc-9.8.4.20250206-wasm32-wasi
-              dlUri: 'https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20250207T172205/wasm32-wasi-ghc-9.8.tar.xz'
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20250207T172205/wasm32-wasi-ghc-9.8.tar.xz
               dlOutput: 93a6700d6db21b789c6501730518a6077d6b816f3a4be8a3badbcf44b6f42f36.tar.xz
-          Linux_Alpine: *ref_7
+          Linux_Alpine:
+            *Linux_UnknownLinux9
     wasm32-wasi-9.6.7.20250206:
       viTags: []
       viArch:
         A_64:
-          Linux_UnknownLinux: &ref_8
+          Linux_UnknownLinux:
+            &Linux_UnknownLinux10
             unknown_versioning:
               dlHash: 6c3f664aa8cdc380848f622e45ede8afb407fe08dde03def28db7110a3f9a719
               dlSubdir: ghc-9.6.7.20250206-wasm32-wasi
-              dlUri: 'https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20250207T172205/wasm32-wasi-ghc-9.6.tar.xz'
+              dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20250207T172205/wasm32-wasi-ghc-9.6.tar.xz
               dlOutput: 6c3f664aa8cdc380848f622e45ede8afb407fe08dde03def28db7110a3f9a719.tar.xz
-          Linux_Alpine: *ref_8
+          Linux_Alpine:
+            *Linux_UnknownLinux10

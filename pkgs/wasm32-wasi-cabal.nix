@@ -12,6 +12,7 @@ let
           "gmp"
           "native"
           "unreg"
+          "10.0"
         ])
       )
       ''

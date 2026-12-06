@@ -72,20 +72,20 @@ via these environment variables:
       compile-time performance is noticeably worse. May be useful for
       debugging the native codegen, since there are less GHC test
       suite failures in the unregisterised codegen at the moment.
-    - The `9.6`/`9.8`/`9.10`/`9.12`/`9.14` flavour tracks the
-      `ghc-9.6`/`ghc-9.8`/`ghc-9.10`/`ghc-9.12`/`ghc-9.14` release
-      branches in our
+    - The `9.6`/`9.8`/`9.10`/`9.12`/`9.14`/`10.0` flavour tracks the
+      `ghc-9.6`/`ghc-9.8`/`ghc-9.10`/`ghc-9.12`/`ghc-9.14`/`ghc-10.0`
+      release branches in our
       [fork](https://gitlab.haskell.org/haskell-wasm/ghc) instead of
       the upstream `master` branch. It uses the `gmp` bignum backend
       and the wasm native codegen.
   - `SKIP_GHC`: set this to skip installing `cabal` and `ghc`
 
 The default flavour is `9.14`. Note that if you use the
-`9.6`/`9.8`/`9.10`/`9.12`/`9.14` flavour, the `wasm32-wasi-cabal`
-wrapper won't automatically set up `head.hackage` in the global config
-file. In the early days of `ghc-9.12`, this may result in more
-packages being rejected at compile time. This is true for both
-nix/non-nix installation methods.
+`9.6`/`9.8`/`9.10`/`9.12`/`9.14`/`10.0` flavour, the
+`wasm32-wasi-cabal` wrapper won't automatically set up `head.hackage`
+in the global config file. In the early days of `ghc-9.12`, this may
+result in more packages being rejected at compile time. This is true
+for both nix/non-nix installation methods.
 
 `setup.sh` requires `curl`, `jq`, `unzip`, `zstd` to run.
 
@@ -107,9 +107,6 @@ please seek support in our [matrix
 channel](https://matrix.to/#/#haskell.wasm:matrix.org) and do not open
 a `ghcup` issue or involve `ghcup` maintainer. Our `ghcup` channel is
 *not* affiliated with the `ghcup` project.
-
-Ensure you use cabal 3.14 or earlier version, there's a fatal
-regression in 3.16 that we're looking into.
 
 ## What it emits when it emits a `.wasm` file?
 

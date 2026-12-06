@@ -7,7 +7,7 @@ async function fetchJSON(url) {
 }
 
 const _stableBindists = fetchJSON(
-  "https://raw.githubusercontent.com/haskell-wasm/ghc-wasm-bindists/master/meta.json"
+  "https://raw.githubusercontent.com/haskell-wasm/ghc-wasm-bindists/master/meta.json",
 );
 
 async function fetchStableBindist(id) {
@@ -18,7 +18,7 @@ async function fetchStableBindist(id) {
 async function fetchGitHubLatestReleaseURL(owner, repo, suffix) {
   return (
     await fetchJSON(
-      `https://api.github.com/repos/${owner}/${repo}/releases/latest`
+      `https://api.github.com/repos/${owner}/${repo}/releases/latest`,
     )
   ).assets.find((e) => e.name.endsWith(suffix)).browser_download_url;
 }
@@ -26,7 +26,7 @@ async function fetchGitHubLatestReleaseURL(owner, repo, suffix) {
 async function fetchurl(url) {
   const cmd = Bun.spawn(
     ["nix", "store", "prefetch-file", "--hash-type", "sha512", "--json", url],
-    { stdin: "ignore", stderr: "ignore" }
+    { stdin: "ignore", stderr: "ignore" },
   );
   const [stdout] = await Promise.all([cmd.stdout.bytes(), cmd.exited]);
   return {
@@ -49,32 +49,42 @@ const _wasm32_wasi_ghc_9_8 = fetchStableBindist("wasm32-wasi-ghc-9.8");
 const _wasm32_wasi_ghc_9_10 = fetchStableBindist("wasm32-wasi-ghc-9.10");
 const _wasm32_wasi_ghc_9_12 = fetchStableBindist("wasm32-wasi-ghc-9.12");
 const _wasm32_wasi_ghc_9_14 = fetchStableBindist("wasm32-wasi-ghc-9.14");
+const _wasm32_wasi_ghc_10_0 = fetchStableBindist("wasm32-wasi-ghc-10.0");
 const _wasm32_wasi_ghc_gmp_aarch64_darwin_9_10 = fetchStableBindist(
-  "wasm32-wasi-ghc-gmp-aarch64-darwin-9.10"
+  "wasm32-wasi-ghc-gmp-aarch64-darwin-9.10",
 );
 const _wasm32_wasi_ghc_gmp_aarch64_darwin_9_12 = fetchStableBindist(
-  "wasm32-wasi-ghc-gmp-aarch64-darwin-9.12"
+  "wasm32-wasi-ghc-gmp-aarch64-darwin-9.12",
 );
 const _wasm32_wasi_ghc_gmp_aarch64_darwin_9_14 = fetchStableBindist(
-  "wasm32-wasi-ghc-gmp-aarch64-darwin-9.14"
+  "wasm32-wasi-ghc-gmp-aarch64-darwin-9.14",
+);
+const _wasm32_wasi_ghc_gmp_aarch64_darwin_10_0 = fetchStableBindist(
+  "wasm32-wasi-ghc-gmp-aarch64-darwin-10.0",
 );
 const _wasm32_wasi_ghc_gmp_x86_64_darwin_9_10 = fetchStableBindist(
-  "wasm32-wasi-ghc-gmp-x86_64-darwin-9.10"
+  "wasm32-wasi-ghc-gmp-x86_64-darwin-9.10",
 );
 const _wasm32_wasi_ghc_gmp_x86_64_darwin_9_12 = fetchStableBindist(
-  "wasm32-wasi-ghc-gmp-x86_64-darwin-9.12"
+  "wasm32-wasi-ghc-gmp-x86_64-darwin-9.12",
 );
 const _wasm32_wasi_ghc_gmp_x86_64_darwin_9_14 = fetchStableBindist(
-  "wasm32-wasi-ghc-gmp-x86_64-darwin-9.14"
+  "wasm32-wasi-ghc-gmp-x86_64-darwin-9.14",
+);
+const _wasm32_wasi_ghc_gmp_x86_64_darwin_10_0 = fetchStableBindist(
+  "wasm32-wasi-ghc-gmp-x86_64-darwin-10.0",
 );
 const _wasm32_wasi_ghc_gmp_aarch64_linux_9_10 = fetchStableBindist(
-  "wasm32-wasi-ghc-gmp-aarch64-linux-9.10"
+  "wasm32-wasi-ghc-gmp-aarch64-linux-9.10",
 );
 const _wasm32_wasi_ghc_gmp_aarch64_linux_9_12 = fetchStableBindist(
-  "wasm32-wasi-ghc-gmp-aarch64-linux-9.12"
+  "wasm32-wasi-ghc-gmp-aarch64-linux-9.12",
 );
 const _wasm32_wasi_ghc_gmp_aarch64_linux_9_14 = fetchStableBindist(
-  "wasm32-wasi-ghc-gmp-aarch64-linux-9.14"
+  "wasm32-wasi-ghc-gmp-aarch64-linux-9.14",
+);
+const _wasm32_wasi_ghc_gmp_aarch64_linux_10_0 = fetchStableBindist(
+  "wasm32-wasi-ghc-gmp-aarch64-linux-10.0",
 );
 const _wasi_sdk = fetchStableBindist("wasi-sdk");
 const _wasi_sdk_aarch64_darwin = fetchStableBindist("wasi-sdk-aarch64-darwin");
@@ -84,74 +94,74 @@ const _libffi_wasm = fetchStableBindist("libffi-wasm");
 const _nodejs = fetchGitHubLatestRelease(
   "haskell-wasm",
   "node-static",
-  "linux-x64-static.tar.xz"
+  "linux-x64-static.tar.xz",
 );
 const _nodejs_aarch64_linux = fetchGitHubLatestRelease(
   "haskell-wasm",
   "node-static",
-  "linux-arm64-static.tar.xz"
+  "linux-arm64-static.tar.xz",
 );
 const _nodejs_aarch64_darwin = fetchGitHubLatestRelease(
   "haskell-wasm",
   "node-static",
-  "darwin-arm64.tar.xz"
+  "darwin-arm64.tar.xz",
 );
 const _nodejs_x86_64_darwin = fetchGitHubLatestRelease(
   "haskell-wasm",
   "node-static",
-  "darwin-x64.tar.xz"
+  "darwin-x64.tar.xz",
 );
 const _binaryen = fetchGitHubLatestRelease(
   "haskell-wasm",
   "binaryen",
-  "x86_64-linux-static.tar.gz"
+  "x86_64-linux-static.tar.gz",
 );
 const _binaryen_aarch64_linux = fetchGitHubLatestRelease(
   "haskell-wasm",
   "binaryen",
-  "aarch64-linux-static.tar.gz"
+  "aarch64-linux-static.tar.gz",
 );
 const _binaryen_aarch64_darwin = fetchGitHubLatestRelease(
   "WebAssembly",
   "binaryen",
-  "arm64-macos.tar.gz"
+  "arm64-macos.tar.gz",
 );
 const _binaryen_x86_64_darwin = fetchGitHubLatestRelease(
   "WebAssembly",
   "binaryen",
-  "x86_64-macos.tar.gz"
+  "x86_64-macos.tar.gz",
 );
 const _wasmtime = fetchGitHubLatestRelease(
   "haskell-wasm",
   "wasm-tools-static",
-  "x86_64-linux.tar.zst"
+  "x86_64-linux.tar.zst",
 );
 const _wasmtime_aarch64_linux = fetchGitHubLatestRelease(
   "haskell-wasm",
   "wasm-tools-static",
-  "aarch64-linux.tar.zst"
+  "aarch64-linux.tar.zst",
 );
 const _wasmtime_aarch64_darwin = fetchGitHubLatestRelease(
   "haskell-wasm",
   "wasm-tools-static",
-  "darwin-aarch64.tar.zst"
+  "darwin-aarch64.tar.zst",
 );
 const _wasmtime_x86_64_darwin = fetchGitHubLatestRelease(
   "haskell-wasm",
   "wasm-tools-static",
-  "darwin-x86_64.tar.zst"
+  "darwin-x86_64.tar.zst",
 );
 const _cabal = fetchurl(
-  "https://downloads.haskell.org/cabal/cabal-install-3.14.2.0/cabal-install-3.14.2.0-x86_64-linux-alpine3_18.tar.xz"
+  "https://downloads.haskell.org/cabal/cabal-install-3.18.2.0/cabal-install-3.18.2.0-x86_64-linux-unknown.tar.xz",
 );
 const _cabal_aarch64_linux = fetchurl(
-  "https://downloads.haskell.org/cabal/cabal-install-3.14.2.0/cabal-install-3.14.2.0-aarch64-linux-alpine3_18.tar.xz"
+  "https://downloads.haskell.org/cabal/cabal-install-3.18.2.0/cabal-install-3.18.2.0-aarch64-linux-unknown.tar.xz",
 );
 const _cabal_aarch64_darwin = fetchurl(
-  "https://downloads.haskell.org/cabal/cabal-install-3.14.2.0/cabal-install-3.14.2.0-aarch64-darwin.tar.xz"
+  "https://downloads.haskell.org/cabal/cabal-install-3.18.2.0/cabal-install-3.18.2.0-aarch64-apple-darwin.tar.xz",
 );
 const _cabal_x86_64_darwin = fetchurl(
-  "https://downloads.haskell.org/cabal/cabal-install-3.14.2.0/cabal-install-3.14.2.0-x86_64-darwin.tar.xz"
+  "https://downloads.haskell.org/cabal/cabal-install-3.18.2.0/cabal-install-3.18.2.0-x86_64-apple-darwin.tar.xz",
 );
 
 await Bun.write(
@@ -166,24 +176,31 @@ await Bun.write(
       "wasm32-wasi-ghc-9.10": await _wasm32_wasi_ghc_9_10,
       "wasm32-wasi-ghc-9.12": await _wasm32_wasi_ghc_9_12,
       "wasm32-wasi-ghc-9.14": await _wasm32_wasi_ghc_9_14,
+      "wasm32-wasi-ghc-10.0": await _wasm32_wasi_ghc_10_0,
       "wasm32-wasi-ghc-gmp-aarch64-darwin-9.10":
         await _wasm32_wasi_ghc_gmp_aarch64_darwin_9_10,
       "wasm32-wasi-ghc-gmp-aarch64-darwin-9.12":
         await _wasm32_wasi_ghc_gmp_aarch64_darwin_9_12,
       "wasm32-wasi-ghc-gmp-aarch64-darwin-9.14":
         await _wasm32_wasi_ghc_gmp_aarch64_darwin_9_14,
+      "wasm32-wasi-ghc-gmp-aarch64-darwin-10.0":
+        await _wasm32_wasi_ghc_gmp_aarch64_darwin_10_0,
       "wasm32-wasi-ghc-gmp-x86_64-darwin-9.10":
         await _wasm32_wasi_ghc_gmp_x86_64_darwin_9_10,
       "wasm32-wasi-ghc-gmp-x86_64-darwin-9.12":
         await _wasm32_wasi_ghc_gmp_x86_64_darwin_9_12,
       "wasm32-wasi-ghc-gmp-x86_64-darwin-9.14":
         await _wasm32_wasi_ghc_gmp_x86_64_darwin_9_14,
+      "wasm32-wasi-ghc-gmp-x86_64-darwin-10.0":
+        await _wasm32_wasi_ghc_gmp_x86_64_darwin_10_0,
       "wasm32-wasi-ghc-gmp-aarch64-linux-9.10":
         await _wasm32_wasi_ghc_gmp_aarch64_linux_9_10,
       "wasm32-wasi-ghc-gmp-aarch64-linux-9.12":
         await _wasm32_wasi_ghc_gmp_aarch64_linux_9_12,
       "wasm32-wasi-ghc-gmp-aarch64-linux-9.14":
         await _wasm32_wasi_ghc_gmp_aarch64_linux_9_14,
+      "wasm32-wasi-ghc-gmp-aarch64-linux-10.0":
+        await _wasm32_wasi_ghc_gmp_aarch64_linux_10_0,
       "wasi-sdk": await _wasi_sdk,
       "wasi-sdk-aarch64-darwin": await _wasi_sdk_aarch64_darwin,
       "wasi-sdk-x86_64-darwin": await _wasi_sdk_x86_64_darwin,
@@ -207,6 +224,6 @@ await Bun.write(
       cabal_x86_64_darwin: await _cabal_x86_64_darwin,
     },
     null,
-    2
-  )
+    2,
+  ),
 );

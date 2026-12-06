@@ -1,15 +1,15 @@
 {
   "wasm32-wasi-ghc-gmp": {
-    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp.tar.xz",
-    "hash": "sha256-W+DoO8ccc5PYGH3qtV+whelMldH2zBqGFP3q6YTx790="
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp.tar.xz",
+    "hash": "sha256-4Fp9rHdQA/N2vNQLNNxXGRiud6Mf/QlAlXRdRFRiQ7M="
   },
   "wasm32-wasi-ghc-native": {
-    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-native.tar.xz",
-    "hash": "sha256-TI+ytyUy8lulga2Z8jTLali3YtBuNFqTJyTCoBrBnkk="
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-native.tar.xz",
+    "hash": "sha256-VKOTjkP2kFKZ7TgmVk5gVG2bLoBc0e0KJSwjmvEB3Uk="
   },
   "wasm32-wasi-ghc-unreg": {
-    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-unreg.tar.xz",
-    "hash": "sha256-ROwLK7MCBRi3zhzCife/KlceEPWJiBksFpILROfI6IE="
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-unreg.tar.xz",
+    "hash": "sha256-Icm9KMuH6dZWt8QGQpfM02s5X4LzdorYHoP55KHaOf8="
   },
   "wasm32-wasi-ghc-9.6": {
     "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20250207T172205/wasm32-wasi-ghc-9.6.tar.xz",
@@ -20,52 +20,68 @@
     "hash": "sha256-k6ZwDW2yG3icZQFzBRimB31rgW86S+ijutvPRLb0LzY="
   },
   "wasm32-wasi-ghc-9.10": {
-    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-9.10.tar.xz",
-    "hash": "sha256-PHjC9jLVFsYi2sfvx7B5YyKlzeyKf2g3v6g0lQmexfE="
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-9.10.tar.xz",
+    "hash": "sha256-b0peDy6wbNYs1mqQS+ivveoI4JH5WCkxuaxQO8IU+SI="
   },
   "wasm32-wasi-ghc-9.12": {
-    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-9.12.tar.xz",
-    "hash": "sha256-9aLA9xmZBpT2bwXcxytId5pVvO7zrNaL4XAvSQ6/4qs="
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-9.12.tar.xz",
+    "hash": "sha256-ReQ027AppLgI8xMAWpNaKFg/qz3MF/0nOYUB/+ANwNk="
   },
   "wasm32-wasi-ghc-9.14": {
-    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-9.14.tar.xz",
-    "hash": "sha256-t9zEcUcuVmNchiTk76kLIbJJGqAndFii3RE+BM73A6U="
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-9.14.tar.xz",
+    "hash": "sha256-W6nMn4sGTeK8niyDXGZdoVJl6P5eZrY98z7PJxCQlFc="
+  },
+  "wasm32-wasi-ghc-10.0": {
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-10.0.tar.xz",
+    "hash": "sha256-n/t/Ltk+Vgz/SQID8J1MC1rtUK5aCQg6LcztV3trn2k="
   },
   "wasm32-wasi-ghc-gmp-aarch64-darwin-9.10": {
-    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-aarch64-darwin-9.10.tar.xz",
-    "hash": "sha256-EFLpcRO4Vs+kH507lIUtgsfOxUI8YsANoPR8DnmxiM4="
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-darwin-9.10.tar.xz",
+    "hash": "sha256-4o3Qln2ZPchRGF9rBkcOsjEZWEzIToXz7xMGH1p+Zp8="
   },
   "wasm32-wasi-ghc-gmp-aarch64-darwin-9.12": {
-    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-aarch64-darwin-9.12.tar.xz",
-    "hash": "sha256-UUD351x6W0XdqJAyuwF8RGjBsIifZI+ulkRC7ZdyQP4="
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-darwin-9.12.tar.xz",
+    "hash": "sha256-JPj/1wjE0sup30Xe4yiwSw8O2WqZumRIzvmetnhQ4m8="
   },
   "wasm32-wasi-ghc-gmp-aarch64-darwin-9.14": {
-    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-aarch64-darwin-9.14.tar.xz",
-    "hash": "sha256-ZdaljW9KNM5dqHfLom2gCS6eLe4TsBiZQuBQxJZHcRY="
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-darwin-9.14.tar.xz",
+    "hash": "sha256-fwcB+SXrDoF2FP2VCs2imJ9ggDVRE3DDvFeP+3SvMRU="
+  },
+  "wasm32-wasi-ghc-gmp-aarch64-darwin-10.0": {
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-darwin-10.0.tar.xz",
+    "hash": "sha256-XcO+RMYPFLk/JjoRfy14ijIZtF3U+e3VUa/8ZAWQpDc="
   },
   "wasm32-wasi-ghc-gmp-x86_64-darwin-9.10": {
-    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-x86_64-darwin-9.10.tar.xz",
-    "hash": "sha256-hShNTQLSONyBdDQI1Fs3x6D3YRa2tEjVhN1xr3Ta1CE="
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-x86_64-darwin-9.10.tar.xz",
+    "hash": "sha256-O+fs+yly/iGlN9EuSGT+NkodgYZNs3sqWN90j/HCCUM="
   },
   "wasm32-wasi-ghc-gmp-x86_64-darwin-9.12": {
-    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-x86_64-darwin-9.12.tar.xz",
-    "hash": "sha256-ulwj6iaJw0JSPT6AHhLWvHY7oFXX3izPxRTPkhTrbpo="
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-x86_64-darwin-9.12.tar.xz",
+    "hash": "sha256-CSbCdVsqwu2N829zdxmlGq9dbZrLf4Y0TWTXTYCSBgc="
   },
   "wasm32-wasi-ghc-gmp-x86_64-darwin-9.14": {
-    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-x86_64-darwin-9.14.tar.xz",
-    "hash": "sha256-gYwXGNoBuBlfUAXXMM89N5RWDBsp1kAQZbGqq+ZM9UU="
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-x86_64-darwin-9.14.tar.xz",
+    "hash": "sha256-HxhzsJs3CRMw0I9A9IfQxTRTlOnJjwovymQ3U7TYRRI="
+  },
+  "wasm32-wasi-ghc-gmp-x86_64-darwin-10.0": {
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-x86_64-darwin-10.0.tar.xz",
+    "hash": "sha256-j+fIv8gYQ5iQL5hEh+zymfgKxYAhyF+19rcZQApBSak="
   },
   "wasm32-wasi-ghc-gmp-aarch64-linux-9.10": {
-    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-aarch64-linux-9.10.tar.xz",
-    "hash": "sha256-CoIPZrZxuBgsnsr8AdA6qkxKnptVzIyGA3GEFkyOsI8="
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-linux-9.10.tar.xz",
+    "hash": "sha256-Yt2wj+ndx+52r0PRj+Ua0J7761ij76HphtOvbAQSLXE="
   },
   "wasm32-wasi-ghc-gmp-aarch64-linux-9.12": {
-    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-aarch64-linux-9.12.tar.xz",
-    "hash": "sha256-AHj5+KLcgTtBUYUoy/x91ikW5rROuFVZK/YgEcWIyrE="
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-linux-9.12.tar.xz",
+    "hash": "sha256-SmsawhaQ4IqFDZu4GGLSV0Z+jUB15C8eLLu6PoAtqzE="
   },
   "wasm32-wasi-ghc-gmp-aarch64-linux-9.14": {
-    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20260731T193144/wasm32-wasi-ghc-gmp-aarch64-linux-9.14.tar.xz",
-    "hash": "sha256-jsSVQDyB5pXlXqgx1I4ftVSTlgpKyw3OHiHA0cdxYX4="
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-linux-9.14.tar.xz",
+    "hash": "sha256-PjQ8JQ1ahcOj9Y5ZOtiTLOTVw/QQ0Migt9TC9PwWdhY="
+  },
+  "wasm32-wasi-ghc-gmp-aarch64-linux-10.0": {
+    "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-linux-10.0.tar.xz",
+    "hash": "sha256-NjmMRMb2U8x3P9cP+PNhzwGzZgilPGB3ccPddqDt1lE="
   },
   "wasi-sdk": {
     "url": "https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20251219T213239/wasi-sdk.tar.gz",
@@ -136,19 +152,19 @@
     "hash": "sha512-qVYJhGzaiaqKtmrBdslnacQ3/5eqj27BbBow7RHTwgBgk8jasNKsfji5Ti1a/QXs6JskVojnE9UAWkiwm9Lf1Q=="
   },
   "cabal": {
-    "url": "https://downloads.haskell.org/cabal/cabal-install-3.14.2.0/cabal-install-3.14.2.0-x86_64-linux-alpine3_18.tar.xz",
-    "hash": "sha512-Hq45Oz6To2FJs8N/E3lDZddZo1jCRbJ2/l315i+GuHm3AEC6Msfp2Kh7A4UjZBklU4L8ehhdw19htjr53hxSOA=="
+    "url": "https://downloads.haskell.org/cabal/cabal-install-3.18.2.0/cabal-install-3.18.2.0-x86_64-linux-unknown.tar.xz",
+    "hash": "sha512-7256kUNzX5M8VYcTQlZIxXvPLLeix5ANjXEsG1+JFzeSApxsyWPBDH7zV6LqbBKyHfrSqmS9LnL0whFUIMvULA=="
   },
   "cabal_aarch64_linux": {
-    "url": "https://downloads.haskell.org/cabal/cabal-install-3.14.2.0/cabal-install-3.14.2.0-aarch64-linux-alpine3_18.tar.xz",
-    "hash": "sha512-JaDF/3wgzsfhiOyLni25ms6P+R3tMTmQuWLlTGDN+7C2l89vZ1NFf+BebwN7/FbVh650yWmM/QNxQblIcJ5hYQ=="
+    "url": "https://downloads.haskell.org/cabal/cabal-install-3.18.2.0/cabal-install-3.18.2.0-aarch64-linux-unknown.tar.xz",
+    "hash": "sha512-JFpJAjEyG5dhoxlF3GSX7MOnmhzwunbc/mNUq1sii3PMnXTExDIG3N/HFeDJAjBK6r1qdWLX/DM9neS7xhA0DA=="
   },
   "cabal_aarch64_darwin": {
-    "url": "https://downloads.haskell.org/cabal/cabal-install-3.14.2.0/cabal-install-3.14.2.0-aarch64-darwin.tar.xz",
-    "hash": "sha512-sll3WAoA2YGf41WFJNGxTnvfndyqrB8jzFuQH6iLQwcxb21/8//hruEo82a+bp+i79CYmmHDzKZzrhZpEvqrPQ=="
+    "url": "https://downloads.haskell.org/cabal/cabal-install-3.18.2.0/cabal-install-3.18.2.0-aarch64-apple-darwin.tar.xz",
+    "hash": "sha512-03f0s1IlDwip9G/YOvb3du50Uv8R4LY+GtrZSWgSN6yj5ZYKr/UPz/YCD1lieaZw33vME8BqWb/WvT0RK9iC1Q=="
   },
   "cabal_x86_64_darwin": {
-    "url": "https://downloads.haskell.org/cabal/cabal-install-3.14.2.0/cabal-install-3.14.2.0-x86_64-darwin.tar.xz",
-    "hash": "sha512-eS1cl/omMcm/ojN2zMoQs8MdEOodhPvwSWFtmYzaVhk5u9mwFKOm42Yvv97NWLbgolb/1bIydjCR5jG4Pkn4Vw=="
+    "url": "https://downloads.haskell.org/cabal/cabal-install-3.18.2.0/cabal-install-3.18.2.0-x86_64-apple-darwin.tar.xz",
+    "hash": "sha512-L3lTiROzgmPTFm0pSCfLbPj43TXEtzcHjz3lQkFJckA8aqex03CzLUp1cSGBaNzsXUCWfbYSoxjjuwG8ctjh6w=="
   }
 }

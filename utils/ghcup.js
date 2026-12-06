@@ -7,7 +7,7 @@ async function fetchJSON(url) {
 }
 
 const meta_json = await fetchJSON(
-  "https://raw.githubusercontent.com/haskell-wasm/ghc-wasm-bindists/master/meta.json"
+  "https://raw.githubusercontent.com/haskell-wasm/ghc-wasm-bindists/master/meta.json",
 );
 
 function sri2hex(sri) {
@@ -30,7 +30,7 @@ const ghcup_metadata = {
   ghcupDownloads: { GHC: {} },
 };
 
-for (const flavour of ["gmp", "9.14", "9.12", "9.10", "9.8", "9.6"]) {
+for (const flavour of ["gmp", "10.0", "9.14", "9.12", "9.10", "9.8", "9.6"]) {
   const ver = meta_json[`wasm32-wasi-ghc-${flavour}`].ghcSubdir
     .replaceAll("ghc-", "")
     .replaceAll("-wasm32-wasi", "");
@@ -51,7 +51,7 @@ for (const flavour of ["gmp", "9.14", "9.12", "9.10", "9.8", "9.6"]) {
     ghcup_metadata.ghcupDownloads.GHC[`wasm32-wasi-${ver}`].viArch.A_ARM64 = {
       Darwin: {
         unknown_versioning: meta2ghcup(
-          meta_json[`wasm32-wasi-ghc-gmp-aarch64-darwin-${flavour}`]
+          meta_json[`wasm32-wasi-ghc-gmp-aarch64-darwin-${flavour}`],
         ),
       },
     };
@@ -61,7 +61,7 @@ for (const flavour of ["gmp", "9.14", "9.12", "9.10", "9.8", "9.6"]) {
     ghcup_metadata.ghcupDownloads.GHC[`wasm32-wasi-${ver}`].viArch.A_64.Darwin =
       {
         unknown_versioning: meta2ghcup(
-          meta_json[`wasm32-wasi-ghc-gmp-x86_64-darwin-${flavour}`]
+          meta_json[`wasm32-wasi-ghc-gmp-x86_64-darwin-${flavour}`],
         ),
       };
   }
@@ -69,7 +69,7 @@ for (const flavour of ["gmp", "9.14", "9.12", "9.10", "9.8", "9.6"]) {
   if (meta_json[`wasm32-wasi-ghc-gmp-aarch64-linux-${flavour}`]) {
     const aarch64_linux = {
       unknown_versioning: meta2ghcup(
-        meta_json[`wasm32-wasi-ghc-gmp-aarch64-linux-${flavour}`]
+        meta_json[`wasm32-wasi-ghc-gmp-aarch64-linux-${flavour}`],
       ),
     };
     ghcup_metadata.ghcupDownloads.GHC[
@@ -83,5 +83,5 @@ for (const flavour of ["gmp", "9.14", "9.12", "9.10", "9.8", "9.6"]) {
 
 await Bun.write(
   "ghcup-wasm-0.0.9.yaml",
-  Bun.YAML.stringify(ghcup_metadata, null, 2)
+  Bun.YAML.stringify(ghcup_metadata, null, 2),
 );
