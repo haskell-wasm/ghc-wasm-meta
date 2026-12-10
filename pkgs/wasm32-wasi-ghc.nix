@@ -81,13 +81,11 @@ stdenvNoCC.mkDerivation {
   enableParallelInstalling = true;
 
   postInstall = ''
-    wrapProgram $out/bin/wasm32-wasi-ghc \
-      --prefix PATH : ${lib.makeBinPath [ nodejs ]} \
-      --set-default NODE_PATH ${npm-deps}/lib/node_modules/@haskell-wasm/ghc-wasm-npm-deps/node_modules
-
-    wrapProgram $out/bin/wasm32-wasi-ghc-9.* \
-      --prefix PATH : ${lib.makeBinPath [ nodejs ]} \
-      --set-default NODE_PATH ${npm-deps}/lib/node_modules/@haskell-wasm/ghc-wasm-npm-deps/node_modules
+    for ghc in "$out/bin/wasm32-wasi-ghc" "$out"/bin/wasm32-wasi-ghc-[0-9]*; do
+      wrapProgram "$ghc" \
+        --prefix PATH : ${lib.makeBinPath [ nodejs ]} \
+        --set-default NODE_PATH ${npm-deps}/lib/node_modules/@haskell-wasm/ghc-wasm-npm-deps/node_modules
+    done
   '';
 
   dontBuild = true;
