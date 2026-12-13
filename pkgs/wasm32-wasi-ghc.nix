@@ -63,6 +63,7 @@ stdenvNoCC.mkDerivation {
         "9.10"
         "9.12"
         "9.14"
+        "10.0"
       ])
       ''
         substituteInPlace lib/*.mjs \
