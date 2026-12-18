@@ -12,7 +12,7 @@ This repo is a nix flake. The default output is a derivation that
 bundles all provided tools:
 
 ```sh
-$ nix shell 'gitlab:haskell-wasm/ghc-wasm-meta?host=gitlab.haskell.org'
+$ nix shell 'github:haskell-wasm/ghc-wasm-meta'
 $ echo 'main = putStrLn "hello world"' > hello.hs
 $ wasm32-wasi-ghc hello.hs -o hello.wasm
 [1 of 2] Compiling Main             ( hello.hs, hello.o )
@@ -36,7 +36,7 @@ This repo also provides an installation script that installs the
 provided tools to `~/.ghc-wasm`:
 
 ```sh
-$ curl https://gitlab.haskell.org/haskell-wasm/ghc-wasm-meta/-/raw/master/bootstrap.sh | sh
+$ curl -L https://raw.githubusercontent.com/haskell-wasm/ghc-wasm-meta/refs/heads/master/bootstrap.sh | sh
 ...
 Everything set up in /home/username/.ghc-wasm.
 Run 'source /home/username/.ghc-wasm/env' to add tools to your PATH.
@@ -95,9 +95,9 @@ We also maintain our own `ghcup` channel in this repo. In case you
 prefer to use `ghcup` to install `wasm32-wasi-ghc`:
 
 ```sh
-$ curl https://gitlab.haskell.org/haskell-wasm/ghc-wasm-meta/-/raw/master/bootstrap.sh | SKIP_GHC=1 sh
+$ curl -L https://raw.githubusercontent.com/haskell-wasm/ghc-wasm-meta/refs/heads/master/bootstrap.sh | SKIP_GHC=1 sh
 $ source ~/.ghc-wasm/env
-$ ghcup config add-release-channel https://gitlab.haskell.org/haskell-wasm/ghc-wasm-meta/-/raw/master/ghcup-wasm-0.0.9.yaml
+$ ghcup config add-release-channel https://raw.githubusercontent.com/haskell-wasm/ghc-wasm-meta/refs/heads/master/ghcup-wasm-0.0.9.yaml
 $ ghcup install ghc wasm32-wasi-9.14 -- $CONFIGURE_ARGS
 $ cabal --with-compiler=wasm32-wasi-ghc-9.14 --with-hc-pkg=wasm32-wasi-ghc-pkg-9.14 --with-hsc2hs=wasm32-wasi-hsc2hs-9.14 --with-haddock=wasm32-wasi-haddock-9.14 build
 ```
