@@ -12,6 +12,28 @@ ghcupDownloads:
               dlSubdir: ghc-10.1.20261130-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp.tar.xz
               dlOutput: e05a7dac775003f376bcd40b34dc571918ae77a31ffd094095745d44546243b3.tar.xz
+              dlInstallSpec:
+                &dlInstallSpec
+                configure:
+                  configArgs:
+                    - "--prefix=${PREFIX}"
+                make:
+                  makeArgs:
+                    - install
+                  makeEnv:
+                    env:
+                      - - DESTDIR
+                        - "${TMPDIR}"
+                    union: PreferSpec
+                preserveMtimes: true
+                exeSymLinked:
+                  - targetPattern:
+                      - bin/wasm32-wasi-*
+                    targetPatternIgnore:
+                      - bin/*.*
+                    linkName: "${TARGETFN}-${PKGVER}"
+                    pVPMajorLinks: true
+                    setName: "${TARGETFN}"
           Linux_Alpine:
             *Linux_UnknownLinux
     wasm32-wasi-10.0.0.20261205:
@@ -25,6 +47,8 @@ ghcupDownloads:
               dlSubdir: ghc-10.0.0.20261205-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-10.0.tar.xz
               dlOutput: 9ffb7f2ed93e560cff490203f09d4c0b5aed50ae5a09083a2dcced577b6b9f69.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
           Linux_Alpine:
             *Linux_UnknownLinux1
           Darwin:
@@ -33,6 +57,8 @@ ghcupDownloads:
               dlSubdir: ghc-10.0.0.20261205-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-x86_64-darwin-10.0.tar.xz
               dlOutput: 8fe7c8bfc8184398902f984487ecf299f80ac58021c85fb5f6b719400a4149a9.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
         A_ARM64:
           Darwin:
             unknown_versioning:
@@ -40,6 +66,8 @@ ghcupDownloads:
               dlSubdir: ghc-10.0.0.20261205-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-darwin-10.0.tar.xz
               dlOutput: 5dc3be44c60f14b93f263a117f2d788a3219b45dd4f9edd551affc640590a437.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
           Linux_UnknownLinux:
             &Linux_UnknownLinux2
             unknown_versioning:
@@ -47,6 +75,8 @@ ghcupDownloads:
               dlSubdir: ghc-10.0.0.20261205-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-linux-10.0.tar.xz
               dlOutput: 36398c44c6f653cc773fd70ff8f361cf01b36608a53c607771c3dd76a0edd651.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
           Linux_Alpine:
             *Linux_UnknownLinux2
     wasm32-wasi-9.14.1.20261206:
@@ -60,6 +90,8 @@ ghcupDownloads:
               dlSubdir: ghc-9.14.1.20261206-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-9.14.tar.xz
               dlOutput: 5ba9cc9f8b064de2bc9e2c835c665da15265e8fe5e66b63df33ecf2710909457.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
           Linux_Alpine:
             *Linux_UnknownLinux3
           Darwin:
@@ -68,6 +100,8 @@ ghcupDownloads:
               dlSubdir: ghc-9.14.1.20261206-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-x86_64-darwin-9.14.tar.xz
               dlOutput: 1f1873b09b37091330d08f40f487d0c5345394e9c98f0a2fca643753b4d84512.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
         A_ARM64:
           Darwin:
             unknown_versioning:
@@ -75,6 +109,8 @@ ghcupDownloads:
               dlSubdir: ghc-9.14.1.20261206-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-darwin-9.14.tar.xz
               dlOutput: 7f0701f925eb0e817614fd950acda2989f608035511370c3bc578ffb74af3115.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
           Linux_UnknownLinux:
             &Linux_UnknownLinux4
             unknown_versioning:
@@ -82,6 +118,8 @@ ghcupDownloads:
               dlSubdir: ghc-9.14.1.20261206-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-linux-9.14.tar.xz
               dlOutput: 3e343c250d5a85c3a3f58e593ad8932ce4d5c3f410d0c8a0b7d4c2f4fc167616.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
           Linux_Alpine:
             *Linux_UnknownLinux4
     wasm32-wasi-9.12.4.20261206:
@@ -95,6 +133,8 @@ ghcupDownloads:
               dlSubdir: ghc-9.12.4.20261206-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-9.12.tar.xz
               dlOutput: 45e434dbb029a4b808f313005a935a28583fab3dcc17fd27398501ffe00dc0d9.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
           Linux_Alpine:
             *Linux_UnknownLinux5
           Darwin:
@@ -103,6 +143,8 @@ ghcupDownloads:
               dlSubdir: ghc-9.12.4.20261206-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-x86_64-darwin-9.12.tar.xz
               dlOutput: 0926c2755b2ac2ed8df36f737719a51aaf5d6d9acb7f86344d64d74d80920607.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
         A_ARM64:
           Darwin:
             unknown_versioning:
@@ -110,6 +152,8 @@ ghcupDownloads:
               dlSubdir: ghc-9.12.4.20261206-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-darwin-9.12.tar.xz
               dlOutput: 24f8ffd708c4d2cba9df45dee328b04b0f0ed96a99ba6448cef99eb67850e26f.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
           Linux_UnknownLinux:
             &Linux_UnknownLinux6
             unknown_versioning:
@@ -117,6 +161,8 @@ ghcupDownloads:
               dlSubdir: ghc-9.12.4.20261206-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-linux-9.12.tar.xz
               dlOutput: 4a6b1ac21690e08a850d9bb81862d257467e8d4075e42f1e2cbbba3e802dab31.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
           Linux_Alpine:
             *Linux_UnknownLinux6
     wasm32-wasi-9.10.3.20261206:
@@ -130,6 +176,8 @@ ghcupDownloads:
               dlSubdir: ghc-9.10.3.20261206-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-9.10.tar.xz
               dlOutput: 6f4a5e0f2eb06cd62cd66a904be8afbdea08e091f9582931b9ac503bc214f922.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
           Linux_Alpine:
             *Linux_UnknownLinux7
           Darwin:
@@ -138,6 +186,8 @@ ghcupDownloads:
               dlSubdir: ghc-9.10.3.20261206-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-x86_64-darwin-9.10.tar.xz
               dlOutput: 3be7ecfb2972fe21a537d12e4864fe364a1d81864db37b2a58df748ff1c20943.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
         A_ARM64:
           Darwin:
             unknown_versioning:
@@ -145,6 +195,8 @@ ghcupDownloads:
               dlSubdir: ghc-9.10.3.20261206-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-darwin-9.10.tar.xz
               dlOutput: e28dd0967d993dc851185f6b06470eb23119584cc84e85f3ef13061f5a7e669f.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
           Linux_UnknownLinux:
             &Linux_UnknownLinux8
             unknown_versioning:
@@ -152,6 +204,8 @@ ghcupDownloads:
               dlSubdir: ghc-9.10.3.20261206-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20261206T191511/wasm32-wasi-ghc-gmp-aarch64-linux-9.10.tar.xz
               dlOutput: 62ddb08fe9ddc7ee76af43d18fe51ad09efbeb58a3efa1e986d3af6c04122d71.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
           Linux_Alpine:
             *Linux_UnknownLinux8
     wasm32-wasi-9.8.4.20250206:
@@ -165,6 +219,8 @@ ghcupDownloads:
               dlSubdir: ghc-9.8.4.20250206-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20250207T172205/wasm32-wasi-ghc-9.8.tar.xz
               dlOutput: 93a6700d6db21b789c6501730518a6077d6b816f3a4be8a3badbcf44b6f42f36.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
           Linux_Alpine:
             *Linux_UnknownLinux9
     wasm32-wasi-9.6.7.20250206:
@@ -178,5 +234,7 @@ ghcupDownloads:
               dlSubdir: ghc-9.6.7.20250206-wasm32-wasi
               dlUri: https://github.com/haskell-wasm/ghc-wasm-bindists/releases/download/20250207T172205/wasm32-wasi-ghc-9.6.tar.xz
               dlOutput: 6c3f664aa8cdc380848f622e45ede8afb407fe08dde03def28db7110a3f9a719.tar.xz
+              dlInstallSpec:
+                *dlInstallSpec
           Linux_Alpine:
             *Linux_UnknownLinux10

@@ -16,12 +16,33 @@ function sri2hex(sri) {
   return Uint8Array.fromBase64(b64).toHex();
 }
 
+// Keep GHCup's Unix install steps, but only link unversioned wrappers
+// present after make install. GHCup adds the version suffixes itself.
+const dlInstallSpec = {
+  configure: { configArgs: ["--prefix=${PREFIX}"] },
+  make: {
+    makeArgs: ["install"],
+    makeEnv: { env: [["DESTDIR", "${TMPDIR}"]], union: "PreferSpec" },
+  },
+  preserveMtimes: true,
+  exeSymLinked: [
+    {
+      targetPattern: ["bin/wasm32-wasi-*"],
+      targetPatternIgnore: ["bin/*.*"],
+      linkName: "${TARGETFN}-${PKGVER}",
+      pVPMajorLinks: true,
+      setName: "${TARGETFN}",
+    },
+  ],
+};
+
 function meta2ghcup(obj) {
   return {
     dlHash: sri2hex(obj.sriHash),
     dlSubdir: obj.ghcSubdir,
     dlUri: obj.mirrorUrl,
     dlOutput: `${sri2hex(obj.sriHash)}.tar.xz`,
+    dlInstallSpec,
   };
 }
 
