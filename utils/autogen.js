@@ -151,17 +151,25 @@ const _wasmtime_x86_64_darwin = fetchGitHubLatestRelease(
   "wasm-tools-static",
   "darwin-x86_64.tar.zst",
 );
-const _cabal = fetchurl(
-  "https://downloads.haskell.org/cabal/cabal-install-3.18.2.0/cabal-install-3.18.2.0-x86_64-linux-unknown.tar.xz",
+const _cabal = fetchGitHubLatestRelease(
+  "haskell",
+  "cabal",
+  "x86_64-linux-unknown.tar.xz",
 );
-const _cabal_aarch64_linux = fetchurl(
-  "https://downloads.haskell.org/cabal/cabal-install-3.18.2.0/cabal-install-3.18.2.0-aarch64-linux-unknown.tar.xz",
+const _cabal_aarch64_linux = fetchGitHubLatestRelease(
+  "haskell",
+  "cabal",
+  "aarch64-linux-unknown.tar.xz",
 );
-const _cabal_aarch64_darwin = fetchurl(
-  "https://downloads.haskell.org/cabal/cabal-install-3.18.2.0/cabal-install-3.18.2.0-aarch64-apple-darwin.tar.xz",
+const _cabal_aarch64_darwin = fetchGitHubLatestRelease(
+  "haskell",
+  "cabal",
+  "aarch64-apple-darwin.tar.xz",
 );
-const _cabal_x86_64_darwin = fetchurl(
-  "https://downloads.haskell.org/cabal/cabal-install-3.18.2.0/cabal-install-3.18.2.0-x86_64-apple-darwin.tar.xz",
+const _cabal_x86_64_darwin = fetchGitHubLatestRelease(
+  "haskell",
+  "cabal",
+  "x86_64-apple-darwin.tar.xz",
 );
 
 await Bun.write(

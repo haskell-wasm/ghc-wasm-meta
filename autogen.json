@@ -152,19 +152,19 @@
     "hash": "sha512-cx38wLKuHFT2kRLoAdIRsOzlFm9JQGZLzY1bbScCBM0uJL/ACv5wRZYmXQKabi6uRIWsA11sCSPKYvaNmRDdZQ=="
   },
   "cabal": {
-    "url": "https://downloads.haskell.org/cabal/cabal-install-3.18.2.0/cabal-install-3.18.2.0-x86_64-linux-unknown.tar.xz",
+    "url": "https://github.com/haskell/cabal/releases/download/cabal-install-v3.18.2.0/cabal-install-3.18.2.0-x86_64-linux-unknown.tar.xz",
     "hash": "sha512-7256kUNzX5M8VYcTQlZIxXvPLLeix5ANjXEsG1+JFzeSApxsyWPBDH7zV6LqbBKyHfrSqmS9LnL0whFUIMvULA=="
   },
   "cabal_aarch64_linux": {
-    "url": "https://downloads.haskell.org/cabal/cabal-install-3.18.2.0/cabal-install-3.18.2.0-aarch64-linux-unknown.tar.xz",
+    "url": "https://github.com/haskell/cabal/releases/download/cabal-install-v3.18.2.0/cabal-install-3.18.2.0-aarch64-linux-unknown.tar.xz",
     "hash": "sha512-JFpJAjEyG5dhoxlF3GSX7MOnmhzwunbc/mNUq1sii3PMnXTExDIG3N/HFeDJAjBK6r1qdWLX/DM9neS7xhA0DA=="
   },
   "cabal_aarch64_darwin": {
-    "url": "https://downloads.haskell.org/cabal/cabal-install-3.18.2.0/cabal-install-3.18.2.0-aarch64-apple-darwin.tar.xz",
+    "url": "https://github.com/haskell/cabal/releases/download/cabal-install-v3.18.2.0/cabal-install-3.18.2.0-aarch64-apple-darwin.tar.xz",
     "hash": "sha512-03f0s1IlDwip9G/YOvb3du50Uv8R4LY+GtrZSWgSN6yj5ZYKr/UPz/YCD1lieaZw33vME8BqWb/WvT0RK9iC1Q=="
   },
   "cabal_x86_64_darwin": {
-    "url": "https://downloads.haskell.org/cabal/cabal-install-3.18.2.0/cabal-install-3.18.2.0-x86_64-apple-darwin.tar.xz",
+    "url": "https://github.com/haskell/cabal/releases/download/cabal-install-v3.18.2.0/cabal-install-3.18.2.0-x86_64-apple-darwin.tar.xz",
     "hash": "sha512-L3lTiROzgmPTFm0pSCfLbPj43TXEtzcHjz3lQkFJckA8aqex03CzLUp1cSGBaNzsXUCWfbYSoxjjuwG8ctjh6w=="
   }
 }
