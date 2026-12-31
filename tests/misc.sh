@@ -56,12 +56,6 @@ $CROSS_EMULATOR $(find . -type f -name bench-fibo.wasm)
 popd
 
 pushd "$(mktemp -d)"
-curl -f -L --retry 5 https://github.com/extism/haskell-pdk/archive/refs/heads/main.tar.gz | tar xz --strip-components=1
-cp $CI_PROJECT_DIR/cabal.project.local .
-wasm32-wasi-cabal build all
-popd
-
-pushd "$(mktemp -d)"
 curl -f -L --retry 5 https://github.com/AntanasKal/SpaceInvaders/archive/refs/heads/develop.tar.gz | tar xz --strip-components=1
 cp $CI_PROJECT_DIR/cabal.project.local .
 echo "constraints: Yampa >= 0.14.12" >> cabal.project.local
